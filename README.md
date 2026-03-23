@@ -53,25 +53,21 @@ No coding experience required for the first tier. By the end, you're engineering
 
 ---
 
-## Structure
+## Example: Tutorial 2 — Context Engineering
 
-```
-index.html              Homepage with tiered tutorial navigation
-prompt-alongs/          Interactive tutorial pages
-research/               Source research and system maps
-assets/                 Images and visual assets
-docs/                   Brand guides and planning documents
-```
+Here's what a prompt-along looks like in practice. In this tutorial, you learn to create layered documentation that transforms Claude's output quality.
+
+**The concept:** AI output is only as good as the context you give it. Most people type a one-line prompt and hope for the best. Context engineering means building structured documents — project briefs, style guides, constraints files — that steer AI toward consistently better results.
+
+**What you build:** By the end of this prompt-along, you have a reusable context document system that you can apply to any project. You learn to layer information so Claude understands not just *what* you want but *how* you think, *what good looks like*, and *what to avoid*.
+
+**Who it's for:** Complete beginners. No coding experience. You just need Claude open in one window and the tutorial in the other.
 
 ---
 
 ## Built with
 
 Static HTML, CSS, and vanilla JS. No build step, no dependencies. Each tutorial is a single self-contained HTML file with inline styles and scripts, deployed via GitHub Pages.
-
-→ [**Launch the prompt-alongs**](https://mvp-club-ai.github.io/getting-started-with-claude)
-
-→ [**Source repo**](https://github.com/MVP-Club-AI/getting-started-with-claude)
 
 ---
 
